@@ -1,0 +1,9 @@
+{
+  "id": "coder",
+  "name": "Coder",
+  "description": "Connect to Coder workspaces as Paseo hosts through the Coder API",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.3"
+  }
+}
